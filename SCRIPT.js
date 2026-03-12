@@ -1,0 +1,7 @@
+document.getElementById("form").addEventListener("submit",function(e){
+
+e.preventDefault()
+
+alert("Cảm ơn bạn đã đăng ký! Chúng tôi sẽ liên hệ sớm.")
+
+})
